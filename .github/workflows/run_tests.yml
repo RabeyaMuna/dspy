@@ -88,7 +88,8 @@ jobs:
     runs-on: ubuntu-latest
     services:
       ollama:
-        image: ollama/ollama:latest
+        # ollama:latest is now a 2026 release; use the ollama release of the code's date
+        image: ollama/ollama:0.11.11
         ports:
         - 11434:11434
     steps:
